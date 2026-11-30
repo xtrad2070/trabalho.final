@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal de Gabriel Teixeira, estudante de Computação.">
+  <title>Início | Gabriel Teixeira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="link-pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html" aria-label="Página inicial">Gabriel<span>.</span></a>
+      <nav class="menu-principal" id="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="cabecalho-acoes">
+        <button class="botao-tema" id="botao-tema" type="button" aria-label="Alternar tema">🌙</button>
+        <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="container hero-conteudo">
+        <div class="hero-texto entrada">
+          <p class="hero-saudacao">Olá, seja bem-vindo(a)</p>
+          <h1 id="titulo-hero">Eu sou o Gabriel Teixeira</h1>
+          <p class="hero-cargo"><strong id="texto-digitado">Estudante de Computação</strong><span class="cursor-digitacao" aria-hidden="true"></span></p>
+          <p class="hero-descricao">
+            Estudo no Departamento de Computação da UNIFIL, em Londrina. Este portfólio reúne
+            meus trabalhos, o que estou aprendendo e as formas de falar comigo.
+          </p>
+          <div class="grupo-botoes">
+            <a class="botao botao-primario" href="projetos.html">Ver projetos</a>
+            <a class="botao botao-secundario" href="contato.html">Entrar em contato</a>
+          </div>
+        </div>
+        <figure class="hero-foto entrada">
+          <div class="moldura-foto">
+            <img src="img/foto-perfil.jpg" alt="Foto de perfil de Gabriel Teixeira" width="400" height="400">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-destaques">
+      <div class="container">
+        <h2 class="secao-titulo revelar" id="titulo-destaques">O que você vai encontrar aqui</h2>
+        <p class="secao-subtitulo revelar">Um resumo rápido do portfólio. Clique em cada cartão para ir direto à página.</p>
+        <div class="grade-cartoes">
+          <article class="cartao revelar">
+            <div class="cartao-icone" aria-hidden="true">👤</div>
+            <h3>Sobre mim</h3>
+            <p>Minha formação, minhas habilidades e o que venho estudando.</p>
+            <p class="cartao-links"><a href="sobre.html">Conhecer mais &rarr;</a></p>
+          </article>
+          <article class="cartao revelar">
+            <div class="cartao-icone" aria-hidden="true">💻</div>
+            <h3>Projetos</h3>
+            <p>Exercícios em Java, documentação de caso de uso e este próprio site.</p>
+            <p class="cartao-links"><a href="projetos.html">Ver projetos &rarr;</a></p>
+          </article>
+          <article class="cartao revelar">
+            <div class="cartao-icone" aria-hidden="true">✉️</div>
+            <h3>Contato</h3>
+            <p>LinkedIn, GitHub, Gmail e um formulário para enviar uma mensagem.</p>
+            <p class="cartao-links"><a href="contato.html">Falar comigo &rarr;</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>&copy; <span id="ano-atual">2026</span> Gabriel Ribeiro Alves Teixeira. Feito com HTML, CSS e JavaScript.</p>
+      <nav class="rodape-links" aria-label="Redes e contato">
+        <a href="https://www.linkedin.com/in/gabriel-ribeiro-562605452/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/xtrad2070" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:gr11022008@gmail.com">Gmail</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

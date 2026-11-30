@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fale com Gabriel Teixeira por LinkedIn, GitHub, Gmail ou formulário.">
+  <title>Contato | Gabriel Teixeira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="link-pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html" aria-label="Página inicial">Gabriel<span>.</span></a>
+      <nav class="menu-principal" id="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="cabecalho-acoes">
+        <button class="botao-tema" id="botao-tema" type="button" aria-label="Alternar tema">🌙</button>
+        <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="container pagina-titulo entrada" aria-labelledby="titulo-contato">
+      <h1 id="titulo-contato">Contato</h1>
+      <p>Vamos conversar? Escolha um canal ou envie uma mensagem pelo formulário.</p>
+    </section>
+
+    <section class="secao" aria-label="Formas de contato">
+      <div class="container contato-grade">
+        <div class="revelar">
+          <h2 class="secao-titulo">Meus canais</h2>
+          <div class="lista-contatos">
+            <a href="https://www.linkedin.com/in/gabriel-ribeiro-562605452/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">💼</span> LinkedIn</a>
+            <a href="https://github.com/xtrad2070" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🐙</span> GitHub</a>
+            <a href="mailto:gr11022008@gmail.com"><span aria-hidden="true">✉️</span> Gmail</a>
+          </div>
+          <div class="grupo-botoes">
+            <button class="botao botao-secundario" id="botao-copiar-email" type="button">Copiar e-mail</button>
+          </div>
+        </div>
+
+        <form class="formulario revelar" id="formulario-contato" novalidate>
+          <h2 class="secao-titulo">Envie uma mensagem</h2>
+          <div class="campo">
+            <label for="campo-nome">Nome</label>
+            <input type="text" id="campo-nome" name="nome" autocomplete="name" placeholder="Seu nome">
+            <span class="campo-erro" role="alert"></span>
+          </div>
+          <div class="campo">
+            <label for="campo-email">E-mail</label>
+            <input type="email" id="campo-email" name="email" autocomplete="email" placeholder="voce@exemplo.com">
+            <span class="campo-erro" role="alert"></span>
+          </div>
+          <div class="campo">
+            <label for="campo-mensagem">Mensagem</label>
+            <textarea id="campo-mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+            <span class="campo-erro" role="alert"></span>
+          </div>
+          <button class="botao botao-primario" type="submit">Enviar mensagem</button>
+          <p class="mensagem-formulario" id="mensagem-formulario" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>&copy; <span id="ano-atual">2026</span> Gabriel Ribeiro Alves Teixeira. Feito com HTML, CSS e JavaScript.</p>
+      <nav class="rodape-links" aria-label="Redes e contato">
+        <a href="https://www.linkedin.com/in/gabriel-ribeiro-562605452/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/xtrad2070" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:gr11022008@gmail.com">Gmail</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
